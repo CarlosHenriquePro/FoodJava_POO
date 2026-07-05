@@ -1,0 +1,13 @@
+{
+  "nomeFantasia": "Food Fast",
+  "cnpj": "11.222.333/0001-81",
+  "endereco": "Av. Epitácio Pessoa, 1000 - João Pessoa",
+  "telefone": "(83) 99999-8888",
+  "categoriaCulinaria": "Restaurante",
+  "caminhoLogo": "C:\\Users\\DAVI RIBEIRO\\Pictures\\Saved Pictures\\Captura de tela 2026-07-02 233507.png",
+  "gerente": {
+    "nome": "José Bonifácio",
+    "email": "gerente@foodjava.com",
+    "senha": "9253caf6701aa61aa4840b6b78e4e710e6a59cd5db1fbf6c6aafca3110df0b8a"
+  }
+}

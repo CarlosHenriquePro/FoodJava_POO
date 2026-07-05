@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToolBar?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.image.ImageView?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="br.edu.ifpb.ads.foodjava.controller.ConfiguracoesRestauranteFXController"
+            prefWidth="900.0"
+            prefHeight="650.0">
+
+    <!-- ================= MENU ================= -->
+
+    <top>
+
+        <VBox>
+
+            <children>
+
+                <MenuBar>
+
+                    <menus>
+
+                        <Menu text="Arquivo">
+
+                            <items>
+
+                                <MenuItem text="Voltar"/>
+
+                                <MenuItem text="Sair"/>
+
+                            </items>
+
+                        </Menu>
+
+                    </menus>
+
+                </MenuBar>
+
+                <ToolBar>
+
+                    <items>
+
+                        <Label text="Configurações do Restaurante"
+                               style="-fx-font-size:20px;
+                                      -fx-font-weight:bold;"/>
+
+                        <Separator/>
+
+                        <Region HBox.hgrow="ALWAYS"/>
+
+                        <Button fx:id="btnAtualizar"
+                                text="Atualizar"
+                                onAction="#atualizar"/>
+
+                    </items>
+
+                </ToolBar>
+
+            </children>
+
+        </VBox>
+
+    </top>
+
+    <!-- ================= CENTRO ================= -->
+
+    <center>
+
+        <VBox spacing="20"
+              alignment="TOP_CENTER">
+
+            <padding>
+
+                <Insets top="25"
+                        right="30"
+                        bottom="25"
+                        left="30"/>
+
+            </padding>
+
+            <children>
+
+                <GridPane hgap="15"
+                          vgap="15">
+
+                    <columnConstraints>
+
+                        <ColumnConstraints prefWidth="180"/>
+
+                        <ColumnConstraints hgrow="ALWAYS"/>
+
+                    </columnConstraints>
+
+                    <children>
+
+                        <Label text="Nome do Restaurante:"
+                               GridPane.rowIndex="0"/>
+
+                        <TextField fx:id="txtNome"
+                                   GridPane.columnIndex="1"
+                                   GridPane.rowIndex="0"/>
+
+                        <Label text="CNPJ:"
+                               GridPane.rowIndex="1"/>
+
+                        <TextField fx:id="txtCnpj"
+                                   GridPane.columnIndex="1"
+                                   GridPane.rowIndex="1"/>
+
+                        <Label text="Telefone:"
+                               GridPane.rowIndex="2"/>
+
+                        <TextField fx:id="txtTelefone"
+                                   GridPane.columnIndex="1"
+                                   GridPane.rowIndex="2"/>
+
+                        <Label text="Endereço:"
+                               GridPane.rowIndex="3"/>
+
+                        <TextField fx:id="txtEndereco"
+                                   GridPane.columnIndex="1"
+                                   GridPane.rowIndex="3"/>
+
+                        <Label text="Categoria:"
+                               GridPane.rowIndex="4"/>
+
+                        <TextField fx:id="txtCategoria"
+                                   GridPane.columnIndex="1"
+                                   GridPane.rowIndex="4"/>
+
+                        <Label text="Logo:"
+                               GridPane.rowIndex="5"/>
+
+                        <VBox spacing="10"
+                              GridPane.columnIndex="1"
+                              GridPane.rowIndex="5">
+
+                            <children>
+
+                                <Button fx:id="btnSelecionarLogo"
+                                        text="Selecionar Logo"
+                                        onAction="#selecionarLogo"/>
+
+                                <ImageView fx:id="imgLogo"
+                                           fitWidth="180"
+                                           fitHeight="180"
+                                           preserveRatio="true"/>
+
+                                <TextField fx:id="txtLogo"
+                                           editable="false"/>
+
+                            </children>
+
+                        </VBox>
+
+                    </children>
+
+                </GridPane>
+
+            </children>
+
+        </VBox>
+
+    </center>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <bottom>
+
+        <HBox spacing="15"
+              alignment="CENTER_RIGHT">
+
+            <padding>
+
+                <Insets top="20"
+                        right="25"
+                        bottom="25"
+                        left="25"/>
+
+            </padding>
+
+            <children>
+
+                <Button fx:id="btnSalvar"
+                        text="Salvar Alterações"
+                        prefWidth="170"
+                        onAction="#salvar"/>
+
+                <Button fx:id="btnCancelar"
+                        text="Cancelar"
+                        prefWidth="140"
+                        onAction="#cancelar"/>
+
+            </children>
+
+        </HBox>
+
+    </bottom>
+
+</BorderPane>

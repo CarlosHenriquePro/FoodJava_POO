@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="br.edu.ifpb.ads.foodjava.controller.HistoricoFXController"
+            prefWidth="1000.0"
+            prefHeight="650.0">
+
+    <!-- ================= CABEÇALHO ================= -->
+
+    <top>
+
+        <HBox alignment="CENTER_LEFT"
+              spacing="15">
+
+            <padding>
+                <Insets top="20"
+                        right="20"
+                        bottom="20"
+                        left="20"/>
+            </padding>
+
+            <children>
+
+                <Label text="Histórico de Pedidos"
+                       style="-fx-font-size:26px;
+                              -fx-font-weight:bold;"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button fx:id="btnAtualizar"
+                        text="Atualizar"
+                        onAction="#atualizar"/>
+
+            </children>
+
+        </HBox>
+
+    </top>
+
+    <!-- ================= CENTRO ================= -->
+
+    <center>
+
+        <VBox spacing="15">
+
+            <padding>
+
+                <Insets top="15"
+                        right="20"
+                        bottom="15"
+                        left="20"/>
+
+            </padding>
+
+            <children>
+
+                <TableView fx:id="tabelaPedidos"
+                           VBox.vgrow="ALWAYS">
+
+                    <columns>
+
+                        <TableColumn fx:id="colId"
+                                     text="ID"
+                                     prefWidth="220"/>
+
+                        <TableColumn fx:id="colData"
+                                     text="Data"
+                                     prefWidth="170"/>
+
+                        <TableColumn fx:id="colStatus"
+                                     text="Status"
+                                     prefWidth="180"/>
+
+                        <TableColumn fx:id="colValor"
+                                     text="Valor Total"
+                                     prefWidth="150"/>
+
+                    </columns>
+
+                </TableView>
+
+            </children>
+
+        </VBox>
+
+    </center>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <bottom>
+
+        <HBox spacing="15"
+              alignment="CENTER_RIGHT">
+
+            <padding>
+
+                <Insets top="15"
+                        right="20"
+                        bottom="20"
+                        left="20"/>
+
+            </padding>
+
+            <children>
+
+                <Button fx:id="btnVoltar"
+                        text="Voltar"
+                        prefWidth="130"
+                        onAction="#voltar"/>
+
+                <Button fx:id="btnCancelarPedido"
+                        text="Cancelar Pedido"
+                        prefWidth="170"
+                        onAction="#cancelarPedido"/>
+
+                <Button fx:id="btnExcluirPedido"
+                        text="Excluir Pedido"
+                        onAction="#excluirPedido"/>
+
+            </children>
+
+        </HBox>
+
+    </bottom>
+
+</BorderPane>

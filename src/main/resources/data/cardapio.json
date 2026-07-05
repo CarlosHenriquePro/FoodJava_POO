@@ -1,0 +1,18 @@
+[
+  {
+    "nome": "COXINHA",
+    "descricao": "Coxinha de Carne, R$ 00,50 POR UNIDADE.",
+    "preco": 0.5,
+    "categoria": "SOBREMESA",
+    "disponivel": true,
+    "imagemPath": "C:\\Users\\DAVI RIBEIRO\\Pictures\\Saved Pictures\\Captura de tela 2026-07-02 233738.png"
+  },
+  {
+    "nome": "BIFE",
+    "descricao": "Carne Bovina",
+    "preco": 25.0,
+    "categoria": "ENTRADA",
+    "disponivel": true,
+    "imagemPath": "C:\\Users\\DAVI RIBEIRO\\Pictures\\Saved Pictures\\Captura de tela 2026-07-02 233936.png"
+  }
+]
